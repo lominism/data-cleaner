@@ -13,6 +13,11 @@ export default function Home() {
           </p>
         </header>
         <DataCleaner />
+        <footer className="mt-16 pt-8 border-t border-border text-center">
+          <p className="text-sm text-muted-foreground">
+            © 2025. Data Cleaner is a product of Gilamesh.
+          </p>
+        </footer>
       </div>
     </main>
   );
